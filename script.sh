@@ -13,3 +13,5 @@ chmod 600 fol_2/*_1.txt fol_2/*_3.txt 2>/dev/null || true
 
 # Files ending _2.txt → everyone can read/write/execute (chmod 777)
 chmod 777 fol_1/*_2.txt fol_2/*_2.txt 2>/dev/null || true
+
+echo "Job completed"
